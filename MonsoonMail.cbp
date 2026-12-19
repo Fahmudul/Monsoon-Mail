@@ -20,7 +20,7 @@
     <Linker>
       <Add option="-static-libgcc" />
       <Add option="-static-libstdc++" />
-      <Add library="freeglut" />
+      <Add library="freeglut/lib/x64/libfreeglut.a" />
       <Add library="opengl32" />
       <Add directory="freeglut/lib/x64" />
     </Linker>
